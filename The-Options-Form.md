@@ -39,22 +39,12 @@ This specifies a section for options. This will create a menu option that will a
 * Icon => The icon to use for the menu button. 
 
 ### Option
-This specifies an option.
+This specifies an option. Each option may have different attributes stored in the form of xml tags. Please check out the list of available option types.
 
-```
-	<option type="">
-			<label></label>
-			<name></name>
-			<value></value>
-			<description></description>
-	</option>
-```
+`<option type=""></option>`
 
 > Attributes
 * Type => The type of option.
-* Label => The label the option will have. 
-* Value => The default value for the option. 
-* Description => An extra description for the option. 
 
 ### Subsection
 This specifies a subsection for options. This will create a submenu under the section that the subsection tag is in. 
