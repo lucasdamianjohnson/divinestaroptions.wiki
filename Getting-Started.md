@@ -3,14 +3,15 @@ This process will change as the development goes along. But as of now all you ne
 
 ## Before You Begin
 All the data for Divine Star Options is stored in XML and JSON files. XML files are used to create the form and the structure of the JSON while JSON just stores the name and values of the options. 
-Create a blank XML and JSON file then make them wrtiable with the chmod command. Then move the XML file into the xml folder and move the JSON file into the data folder. 
+Create a blank XML and JSON file then make move the XML file into the _xml_ folder and the JSON file into the _data_ folder. 
+Then make them writable. One method is through chmod command.  
 ```console
 dsm:divinestaroptions Admin$ touch generaloptions.xml
 dsm:divinestaroptions Admin$ touch generaloptions.json
-dsm:divinestaroptions Admin$ chmod 777 generaloptions.xml
-dsm:divinestaroptions Admin$ chmod 777 generaloptions.json
 dsm:divinestaroptions Admin$ mv generaloptions.xml xml
 dsm:divinestaroptions Admin$ mv generaloptions.json data
+dsm:divinestaroptions Admin$ chmod 777 xml/generaloptions.xml
+dsm:divinestaroptions Admin$ chmod 777 data/generaloptions.json
 ```
 ## Setting Up In PHP
 Include the files where you need them and look at the example set up below. 
