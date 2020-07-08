@@ -1,0 +1,36 @@
+This will go over how to create the options form in the XML. 
+
+Below is an example of a simple form XML file. 
+```<?xml version="1.0" encoding="UTF-8"?>
+<divinestaroptions>
+	<section for='generaloptions' name="mainoptins" title="Main Options" icon="">
+		<option type="text">
+			<label>Test 1</label>
+			<name>test1</name>
+			<value>#1a1a1a</value>
+			<description> This is the first test option. </description>
+		</option>
+		<subsection for='generaloptions' name="subsection1" title="Sub Section Options" icon="">
+			<option type="text">
+				<label>Sub test 1</label>
+				<name>subtest1</name>
+				<value>sub test 1</value>
+				<description> This is the sub section test option. </description>
+		    </option>
+		</subsection>
+	</section>
+</divinestaroptions>
+
+## XML Tags and Attributes
+
+### Section
+This specifies a section for options. This will create a menu option that will appear on the right sidebar. 
+> Attributes
+* For => The name of the file where the option values are stored. 
+* Name => The name of the section. This must be unique. 
+* Title => The title of the section. This will appear above the options form. 
+
+
+
+
+
