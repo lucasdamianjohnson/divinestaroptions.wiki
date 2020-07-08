@@ -1,7 +1,7 @@
 Below you will find a current list of supported option types and how to use them. 
 ### Text
 This will generate an input with a type of text.
-```
+```xml
 <option type="text">
  <label></label>
  <name></name>
@@ -26,7 +26,7 @@ This will generate an input with a type of text.
 
 ### Number
 This will generate an input with a type of number.
-```
+```xml
 <option type="number">
  <label></label>
  <name></name>
@@ -47,7 +47,7 @@ This will generate an input with a type of number.
 
 ### Checkbox
 This will generate an input with a type of checkbox.
-```
+```xml
 <option type="checkbox">
  <title></title>
  <label></label>
