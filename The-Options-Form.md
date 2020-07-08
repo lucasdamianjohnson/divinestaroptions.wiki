@@ -40,6 +40,7 @@ This specifies a section for options. This will create a menu option that will a
 
 ### Option
 This specifies an option. Each option may have different attributes stored in the form of xml tags. Please check out the list of available option types.
+[View List](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types)
 
 `<option type=""></option>`
 
