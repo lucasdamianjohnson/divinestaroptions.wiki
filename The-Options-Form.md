@@ -1,7 +1,7 @@
 This will go over how to create the options form in the XML. 
 
 Below is an example of a simple form XML file. 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <divinestaroptions>
 	<section for='generaloptions' name="mainoptins" title="Main Options" icon="">
@@ -30,7 +30,9 @@ Below is an example of a simple form XML file.
 ### Section
 This specifies a section for options. This will create a menu option that will appear on the right sidebar.
 
-`<section for='' name="" title="" icon=""></section>`
+```xml
+<section for='' name="" title="" icon=""></section>
+```
 
 > Attributes
 * For => The name of the file where the option values are stored. 
@@ -42,7 +44,9 @@ This specifies a section for options. This will create a menu option that will a
 This specifies an option. Each option may have different attributes stored in the form of xml tags. Please check out the list of available option types.
 [View List](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types)
 
-`<option type=""></option>`
+```xml
+<option type=""></option>
+```
 
 > Attributes
 * Type => The type of option.
@@ -50,7 +54,9 @@ This specifies an option. Each option may have different attributes stored in th
 ### Subsection
 This specifies a subsection for options. This will create a submenu under the section that the subsection tag is in. 
 
-`<subsection for='' name="" title="" icon=""></subsection>`
+```xml
+<subsection for='' name="" title="" icon=""></subsection>
+```
 
 > Attributes
 * For => The name of the file where the option values are stored. 
