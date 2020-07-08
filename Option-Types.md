@@ -46,6 +46,30 @@ This will generate an input with a type of number.
 * description
     + Same as an option type of text. 
 
+### Checkbox
+This will generate an input with a type of checkbox.
+```
+<option type="checkbox">
+ <title>Check box test</title>
+ <label>Sub test 3</label>
+ <name>checkboxtest1</name>
+ <value>true</value>
+ <description> This is a description for a checkbox.</description>
+</option>
+```
+
+> Attributes
+* title
+    + The text to show on the left-hand side of the checkbox.
+* label
+    + Same as an option type of text. 
+* name
+    + Same as an option type of text. 
+* value
+    + Same as an option type of text. 
+    + Leave blank for it to be unchecked otherwise if anything is put here it will be marked as checked.
+* description
+    + Same as an option type of text. 
+
 
  
-
