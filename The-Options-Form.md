@@ -67,6 +67,13 @@ This specifies a subsection for options. This will create a submenu under the se
 * Title => The title of the section. This will appear above the options form.
 * Icon => The icon to use for the menu button. 
 
+## Option Types
+Below you will find a current list of supported option types and how to use them. 
+### Text
+
+`<option type="text"></option>`
+
+If the option type is set to text it will output a HTML input type of text. 
 
 
 
