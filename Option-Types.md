@@ -49,11 +49,11 @@ This will generate an input with a type of number.
 This will generate an input with a type of checkbox.
 ```
 <option type="checkbox">
- <title>Check box test</title>
- <label>Sub test 3</label>
- <name>checkboxtest1</name>
- <value>true</value>
- <description> This is a description for a checkbox.</description>
+ <title></title>
+ <label></label>
+ <name></name>
+ <value></value>
+ <description></description>
 </option>
 ```
 
