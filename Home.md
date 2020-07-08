@@ -1,4 +1,4 @@
-![](https://divinestarcoaching.com/wp-content/uploads/2020/03/logo-smaller-redo.png =250x)
+![](https://lukejohnson.media/wp-content/uploads/2020/07/logo-small.png)
 # Welcome to the Wiki for Divine Star Options. 
 
 ## What is Divine Star Options? 
