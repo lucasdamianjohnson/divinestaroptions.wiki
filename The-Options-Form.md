@@ -30,7 +30,7 @@ Below is an example of a simple form XML file.
 ### Section
 This specifies a section for options. This will create a menu option that will appear on the right sidebar.
 
-`<section for='generaloptions' name="mainoptins" title="Main Options" icon=""></section>`
+`<section for='' name="" title="" icon=""></section>`
 
 > Attributes
 * For => The name of the file where the option values are stored. 
@@ -42,11 +42,11 @@ This specifies a section for options. This will create a menu option that will a
 This specifies an option.
 
 ```
-	<option type="text">
-			<label>Test 1</label>
-			<name>test1</name>
-			<value>#1a1a1a</value>
-			<description> This is the first test option. </description>
+	<option type="">
+			<label></label>
+			<name></name>
+			<value></value>
+			<description></description>
 	</option>
 ```
 
@@ -59,7 +59,7 @@ This specifies an option.
 ### Subsection
 This specifies a subsection for options. This will create a submenu under the section that the subsection tag is in. 
 
-`<subsection for='generaloptions' name="subsection1" title="Sub Section Options" icon=""></subsection>`
+`<subsection for='' name="" title="" icon=""></subsection>`
 
 > Attributes
 * For => The name of the file where the option values are stored. 
