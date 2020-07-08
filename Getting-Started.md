@@ -53,7 +53,8 @@ $dsbof->get_options_form('generaloptions');
 
 /*
 *Integrating Updating With WordPress
-*The options form uses javascript ajax calls to update the form. Thus we need to add the update function to WordPress Ajax API. 
+*The options form uses javascript ajax calls to update the form. 
+*Thus we need to add the update function to WordPress Ajax API. 
 *The process is very simple. Just use this code and the method will be added. 
 *Please do not change the action name. 
 */
