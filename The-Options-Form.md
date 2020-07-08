@@ -20,15 +20,18 @@ Below is an example of a simple form XML file.
 		</subsection>
 	</section>
 </divinestaroptions>
+```
 
 ## XML Tags and Attributes
 
 ### Section
 This specifies a section for options. This will create a menu option that will appear on the right sidebar. 
+`<section for='generaloptions' name="mainoptins" title="Main Options" icon="">`
 > Attributes
 * For => The name of the file where the option values are stored. 
 * Name => The name of the section. This must be unique. 
-* Title => The title of the section. This will appear above the options form. 
+* Title => The title of the section. This will appear above the options form.
+* Icon => The icon to use for the menu button. 
 
 
 
