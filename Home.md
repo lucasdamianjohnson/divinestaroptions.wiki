@@ -1,5 +1,7 @@
-![](https://lukejohnson.media/wp-content/uploads/2020/07/logo-small.png)
-<div style="text-align:center"><img src="https://lukejohnson.media/wp-content/uploads/2020/07/logo-small.png" /></div
+<p align="center">
+  <img src="https://lukejohnson.media/wp-content/uploads/2020/07/logo-small.png" />
+</p>
+
 # Welcome to the Wiki for Divine Star Options. 
 
 ## What is Divine Star Options? 
