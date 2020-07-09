@@ -68,7 +68,39 @@ This will generate an input with a type of checkbox.
     + Same as an option type of text. 
     + Leave blank for it to be unchecked otherwise if anything is put here it will be marked as checked.
 * description
+    + Same as an option type of text.
+
+### Select Dropdown
+```xml
+<option type="selectdropdown">
+ <label></label>
+ <name></name>
+ <value></value>
+ <description></description>
+ <so>
+  <sog label=''>
+   <o value=''></o>
+  </sog>
+  <o value=''></o>
+ </so>
+</option> 
+```
+
+> Attributes
+* label
     + Same as an option type of text. 
-
-
+* name
+    + Same as an option type of text. 
+* value
+    + Same as an option type of text. 
+    + Leave blank for it to be unchecked otherwise if anything is put here it will be marked as checked.
+* description
+    + Same as an option type of text.
+* so
+    + This is the set of options for the dropdown.
+* sog
+    + This is an option group. This is not mandatory. You can place the options just inside the so tag.
+* o
+    + This is an option. Set value to the value of the option.
+    + This text inside the tag will be displayed on the dropdown. 
  
