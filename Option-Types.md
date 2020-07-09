@@ -133,3 +133,36 @@ This will create a generic option. It will not show up in the form.
 * value
     + The default value of the generic option. 
 
+### Custom Function
+This will call a function with the name given that is created in the DivineStarOptionsCustomFunctions class. 
+Create your function in there and set the parameter to be an option. The function will be passed the XML object so you can add any attributes
+you want and pass them as parameters. You can also get the values of options within the class. 
+Anything your function returns will be echoed into the form. 
+
+Example custom function:
+```php 
+
+
+class DivineStarOptionsCustomFunctions
+{
+	
+	function first_function($option) {
+		return <<<HTML
+<tr><td><tr><td><button id='imagebuttontest'>upload image</button><div id='putimagehere'></div></td></tr></td></tr>
+HTML;		
+	}
+
+
+}
+
+```
+
+```xml
+<option type='custom_function'>
+ <function>first_function</function>
+</option>
+```
+> Attributes
+* function
+    + The name of the function in the DivineStarOptionsCustomFunctions class you would like to call. 
+
