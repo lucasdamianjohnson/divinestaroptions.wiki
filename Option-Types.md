@@ -103,4 +103,18 @@ This will generate an input with a type of checkbox.
 * o
     + This is an option. Set value to the value of the option.
     + This text inside the tag will be displayed on the dropdown. 
- 
+
+### Form HTML
+Add custom HTML to the form. 
+```xml
+<option type='formhtml'>
+ <value>
+<![CDATA[		
+]]>
+ </value>
+</option>
+``` 
+> Attributes
+* value
+    + The HTML you would like to add to the form. 
+    + Must be wrapped in `<![CDATA[ ]]>`
