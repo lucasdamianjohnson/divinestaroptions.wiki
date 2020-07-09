@@ -118,3 +118,18 @@ Add custom HTML to the form.
 * value
     + The HTML you would like to add to the form. 
     + Must be wrapped in `<![CDATA[ ]]>`
+
+### Generic
+This will create a generic option. It will not show up in the form. 
+```xml
+<option type='generic'>
+ <name></name>
+ <value></value>
+</option>
+```
+> Attributes
+* name
+    + The id of the generic option.
+* value
+    + The default value of the generic option. 
+
