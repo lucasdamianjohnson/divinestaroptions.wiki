@@ -1,4 +1,30 @@
 Below you will find a current list of supported option types and how to use them. 
+## Images
+
+### Single Image From WordPress
+Allow the user to select a single image from WordPress. When they press the add button the WordPress Media Uploaded will open and allow them to select an image. 
+```xml
+<option type="singleimage" mode="wp" >
+ <name></name>
+ <label></label>
+ <value></value>
+ <size></size>
+</option>
+```
+> Attributes
+* name
+    + The name attribute of the input.
+    + This will be the ID of the option. 
+    + Must be unique. 
+* label
+    + The form label.
+* value
+    + The default image id.
+* size
+    + The WordPress image size. 
+
+## Simple Types
+Simple types are just an option with one value. 
 ### Text
 This will generate an input with a type of text.
 ```xml
