@@ -22,6 +22,24 @@ Allow the user to select a single image from WordPress. When they press the add 
     + The default image id.
 * size
     + The WordPress image size. 
+> Returns
+
+```javascript
+{
+    "id":"",          //WordPress Image ID
+    "orgsrc":"",      //The original image source. 
+    "size":"",        //The WP image size.
+    "src":"",         //The WP image source from the WP image size.
+    "alt":"",         //The image alt.
+    "title":"",       //The image title.
+    "caption":"",     //The image caption.
+    "description":"", //The image description.
+    "orgwidth":"",    //The original image width.
+    "orgheight":""    //The original image height. 
+}
+```
+
+
 
 ## Simple Types
 Simple types are just an option with one value. 
