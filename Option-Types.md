@@ -26,18 +26,31 @@ Allow the user to select a single image from WordPress. When they press the add 
 
 ```javascript
 {
-    "id":"",          //WordPress Image ID
-    "orgsrc":"",      //The original image source. 
-    "size":"",        //The WP image size.
-    "src":"",         //The WP image source from the WP image size.
-    "alt":"",         //The image alt.
-    "title":"",       //The image title.
-    "caption":"",     //The image caption.
-    "description":"", //The image description.
-    "orgwidth":"",    //The original image width.
-    "orgheight":""    //The original image height. 
+    "id":"",          
+    "orgsrc":"",    
+    "size":"",     
+    "src":"",         
+    "alt":"",         
+    "title":"",       
+    "caption":"",    
+    "description":"", 
+    "orgwidth":"",    
+    "orgheight":""   
 }
 ```
+| Name        | Value           | 
+| :------------- |:------------- | 
+| id      | The WP image ID. |
+| orgsrc      | The original image source. |   
+| size | The WP image size. |  
+| src | The WP image source from the WP image size. |  
+| alt | The image alt. | 
+| title | The image title. |  
+| caption | The image caption. |  
+| description | The image description. |  
+| orgwidth | The original image width. |  
+| orgheight | The original image height.  |   
+  
 
 
 
