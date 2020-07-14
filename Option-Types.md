@@ -79,6 +79,8 @@ Allows you to create a sortable list. The values will be stores as a comma separ
 
 > Modes
 
+More coming soon. 
+
 ## Generic
 This will create a generic option. It will not show up in the form. 
 ```xml
@@ -271,6 +273,37 @@ This will generate an input with a type of text.
     + If set this will put a description under the HTML input.
     + This will also add an 'aria-describedby' to the HTML input.
     + The ID for the aria will be created from the name of the option plus "-description"
+
+## Text Styles
+Various option types and groups for fonts. 
+
+### Font
+```xml
+<option type="font" mode="">
+ <label></label>
+ <name></name>
+ <value></value>
+</option>
+```
+> Attributes
+
+* label
+    + The text for the label of the text HTML input.
+* name
+    + The name attribute of the input.
+    + This will be the ID of the option. 
+* value
+    + The default value of the option.
+* description
+    + If set this will put a description under the HTML input.
+    + This will also add an 'aria-describedby' to the HTML input.
+    + The ID for the aria will be created from the name of the option plus "-description"
+
+> Modes
+
+**font-family**
+
+Will output a search dropdown for the user to select a font. 
 
 
 
