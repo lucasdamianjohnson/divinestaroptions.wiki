@@ -181,6 +181,8 @@ This will create a searchable dropdown.
 
 [Example HTML output on CodePen](https://codepen.io/lucasdamianjohnson/pen/vYLaPoa?editors=1111)
 
+## Content Types
+
 ### Form HTML
 Add custom HTML to the form. 
 ```xml
@@ -196,7 +198,7 @@ Add custom HTML to the form.
     + The HTML you would like to add to the form. 
     + Must be wrapped in `<![CDATA[ ]]>`
 
-### Generic
+## Generic
 This will create a generic option. It will not show up in the form. 
 ```xml
 <option type='generic'>
@@ -210,7 +212,7 @@ This will create a generic option. It will not show up in the form.
 * value
     + The default value of the generic option. 
 
-### Custom Function
+## Custom Function
 This will call a function with the name given that is created in the DivineStarOptionsCustomFunctions class. 
 Create your function in there and set the parameter to be an option. The function will be passed the XML object so you can add any attributes
 you want and pass them as parameters. You can also get the values of options within the class. 
