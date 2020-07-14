@@ -129,7 +129,7 @@ This will generate an input with a type of checkbox.
 
 ### Select Dropdown
 ```xml
-<option type="selectdropdown">
+<option type="selectdropdown" mode="">
  <label></label>
  <name></name>
  <value></value>
@@ -144,6 +144,8 @@ This will generate an input with a type of checkbox.
 ```
 
 > Attributes
+* mode 
+    + The mode to create the select drop down in.
 * label
     + Same as an option type of text. 
 * name
@@ -160,6 +162,24 @@ This will generate an input with a type of checkbox.
 * o
     + This is an option. Set value to the value of the option.
     + This text inside the tag will be displayed on the dropdown. 
+
+> Modes
+
+**normal**
+```xml
+<option type="selectdropdown" mode="">
+```
+
+You can leave the mode blank and the selectdropdown will output as a HTML select input. 
+
+**searchable**
+```xml
+<option type="selectdropdown" mode="searchable">
+```
+
+This will create a searchable dropdown. 
+
+[Example HTML output on CodePen](https://codepen.io/lucasdamianjohnson/pen/vYLaPoa?editors=1111)
 
 ### Form HTML
 Add custom HTML to the form. 
