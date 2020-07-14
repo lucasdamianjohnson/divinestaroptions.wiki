@@ -2,10 +2,11 @@
 * [Getting Started](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Getting-Started)
 * [The Options Form](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/The-Options-Form)
 * [Option Types](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types)
-
     + [Custom Function](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types/#custom-function)
     + [Content Types](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types/#content-types)
     + [Generic](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types/#generic)
+    + [Drag And Drop](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types/#drag-and-drop)
+        - [Sortable List](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types/#sortable-list)
     + [Images](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#images)
         - [Single Image From WordPress](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types/#single-image-from-wordpress)
     + [Simple Types](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#simple-types)
@@ -13,6 +14,8 @@
         - [Number](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#number)
         - [Select Dropdown](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#select-dropdown)
         - [Text](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#text)
+    + [Text Styles](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#text-styles) 
+        - [Font](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Option-Types#font)
 * [Development and Testing](https://github.com/lucasdamianjohnson/divinestaroptions/wiki/Development-and-Testing)
    
     
