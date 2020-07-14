@@ -1,4 +1,68 @@
 Below you will find a current list of supported option types and how to use them. 
+## Custom Function
+This will call a function with the name given that is created in the DivineStarOptionsCustomFunctions class. 
+Create your function in there and set the parameter to be an option. The function will be passed the XML object so you can add any attributes
+you want and pass them as parameters. You can also get the values of options within the class. 
+Anything your function returns will be echoed into the form. 
+
+Example custom function:
+```php 
+
+
+class DivineStarOptionsCustomFunctions
+{
+	
+	function first_function($option) {
+		return <<<HTML
+<tr><td><tr><td><button id='imagebuttontest'>upload image</button><div id='putimagehere'></div></td></tr></td></tr>
+HTML;		
+	}
+
+
+}
+
+```
+
+```xml
+<option type='custom_function'>
+ <function>first_function</function>
+</option>
+```
+> Attributes
+* function
+    + The name of the function in the DivineStarOptionsCustomFunctions class you would like to call. 
+
+
+## Content Types
+
+### Form HTML
+Add custom HTML to the form. 
+```xml
+<option type='formhtml'>
+ <value>
+<![CDATA[		
+]]>
+ </value>
+</option>
+``` 
+> Attributes
+* value
+    + The HTML you would like to add to the form. 
+    + Must be wrapped in `<![CDATA[ ]]>`
+
+## Generic
+This will create a generic option. It will not show up in the form. 
+```xml
+<option type='generic'>
+ <name></name>
+ <value></value>
+</option>
+```
+> Attributes
+* name
+    + The id of the generic option.
+* value
+    + The default value of the generic option. 
 ## Images
 
 ### Single Image From WordPress
@@ -51,9 +115,6 @@ Allow the user to select a single image from WordPress. When they press the add 
 | orgwidth | The original image width. |  
 | orgheight | The original image height.  |   
   
-
-
-
 ## Simple Types
 Simple types are just an option with one value. 
 ### Text
@@ -181,67 +242,6 @@ This will create a searchable dropdown.
 
 [Example HTML output on CodePen](https://codepen.io/lucasdamianjohnson/pen/vYLaPoa?editors=1111)
 
-## Content Types
-
-### Form HTML
-Add custom HTML to the form. 
-```xml
-<option type='formhtml'>
- <value>
-<![CDATA[		
-]]>
- </value>
-</option>
-``` 
-> Attributes
-* value
-    + The HTML you would like to add to the form. 
-    + Must be wrapped in `<![CDATA[ ]]>`
-
-## Generic
-This will create a generic option. It will not show up in the form. 
-```xml
-<option type='generic'>
- <name></name>
- <value></value>
-</option>
-```
-> Attributes
-* name
-    + The id of the generic option.
-* value
-    + The default value of the generic option. 
-
-## Custom Function
-This will call a function with the name given that is created in the DivineStarOptionsCustomFunctions class. 
-Create your function in there and set the parameter to be an option. The function will be passed the XML object so you can add any attributes
-you want and pass them as parameters. You can also get the values of options within the class. 
-Anything your function returns will be echoed into the form. 
-
-Example custom function:
-```php 
 
 
-class DivineStarOptionsCustomFunctions
-{
-	
-	function first_function($option) {
-		return <<<HTML
-<tr><td><tr><td><button id='imagebuttontest'>upload image</button><div id='putimagehere'></div></td></tr></td></tr>
-HTML;		
-	}
-
-
-}
-
-```
-
-```xml
-<option type='custom_function'>
- <function>first_function</function>
-</option>
-```
-> Attributes
-* function
-    + The name of the function in the DivineStarOptionsCustomFunctions class you would like to call. 
 
